@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="YOUR STORE - Fun, colorful and clearly toy-oriented outdoor water toys.">
+<title>YOUR STORE | Toys • Fun • Always!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">
+  <div>Quality Toys Today, Brighter Kids Tomorrow!</div>
+  <div>♧ Cash on Delivery &nbsp; | &nbsp; ⚡ Fast Delivery &nbsp; | &nbsp; ♡ Trusted Store</div>
+</div>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#home"><span class="bag">▰</span><span>YOUR<span>STORE</span><small>Toys • Fun • Always!</small></span></a>
+    <nav>
+      <a class="active" href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="icons"><button onclick="openCart()">⌕</button><button onclick="openCart()">🛒 <b id="cartCount">0</b></button><button>♙</button></div>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-copy">
+    <div class="hero-eyebrow">FUN • PLAY • SUMMER</div>
+    <h1>FUN TODAY<br><span>ADVENTURES ALWAYS!</span></h1>
+    <p>Premium Toy & Water Toys for Kids</p>
+    <div class="hero-features"><div>🚀<b>Safe<br>Toys</b></div><div>♢<b>Best<br>Quality</b></div><div>▣<b>Fast<br>Delivery</b></div></div>
+    <a class="shop-btn" href="#products">Shop Now →</a>
+  </div>
+  <div class="hero-art">
+    <div class="water">💦</div>
+    <div class="toy">💜</div>
+    <div class="hero-label">ELECTRIC<br><strong>WATER TOY</strong><small>RECHARGEABLE</small></div>
+    <div class="new">NEW</div>
+  </div>
+</section>
+
+<section id="products" class="products-section">
+  <div class="section-title"><small>OUR COLLECTION</small><h2>Featured Products</h2></div>
+  <div class="products">
+    <article class="card">
+      <div class="product-img red"><span>💦</span><em>POPULAR</em></div>
+      <h3>Turbo Water Blaster</h3><p>Colorful outdoor water toy</p><div class="price">Rs. 2,499</div>
+      <div class="stars">★★★★★ <small>(32)</small></div><button onclick="add('Turbo Water Blaster',2499)">🛒 Add to Cart</button><button class="whatsapp" onclick="orderWhatsApp('Turbo Water Blaster',2499)">☘ Buy on WhatsApp</button>
+    </article>
+    <article class="card">
+      <div class="product-img blue"><span>💧</span></div>
+      <h3>Classic Water Shooter</h3><p>Lightweight summer toy</p><div class="price">Rs. 2,799</div>
+      <div class="stars">★★★★★ <small>(28)</small></div><button onclick="add('Classic Water Shooter',2799)">🛒 Add to Cart</button><button class="whatsapp" onclick="orderWhatsApp('Classic Water Shooter',2799)">☘ Buy on WhatsApp</button>
+    </article>
+    <article class="card">
+      <div class="product-img purple"><span>🚀</span></div>
+      <h3>Power Splash Toy</h3><p>Fun rechargeable-style toy</p><div class="price">Rs. 2,599</div>
+      <div class="stars">★★★★★ <small>(21)</small></div><button onclick="add('Power Splash Toy',2599)">🛒 Add to Cart</button><button class="whatsapp" onclick="orderWhatsApp('Power Splash Toy',2599)">☘ Buy on WhatsApp</button>
+    </article>
+    <article class="card">
+      <div class="product-img green"><span>🌊</span></div>
+      <h3>Adventure Water Toy</h3><p>Outdoor splash-time fun</p><div class="price">Rs. 2,299</div>
+      <div class="stars">★★★★★ <small>(26)</small></div><button onclick="add('Adventure Water Toy',2299)">🛒 Add to Cart</button><button class="whatsapp" onclick="orderWhatsApp('Adventure Water Toy',2299)">☘ Buy on WhatsApp</button>
+    </article>
+    <article class="card">
+      <div class="product-img photo"><img src="images/water-blaster.jpg" alt="Rechargeable electric water toy"></div>
+      <h3>Electric Water Gun Toy</h3><p>Rechargeable 380ml water toy</p><div class="price">Rs. 2,999</div>
+      <div class="stars">★★★★★ <small>(45)</small></div><button onclick="add('Electric Water Gun Toy',2999)">🛒 Add to Cart</button><button class="whatsapp" onclick="orderWhatsApp('Electric Water Gun Toy',2999)">☘ Buy on WhatsApp</button>
+    </article>
+  </div>
+</section>
+
+<section class="trust">
+  <div>🎮 <b>Best Toys</b><small>Best Memories</small></div>
+  <div>♢ <b>Safe for Kids</b><small>Our Priority</small></div>
+  <div>▣ <b>Cash on Delivery</b><small>All Over Pakistan</small></div>
+  <div>☘ <b>Need Help?</b><small>Chat on WhatsApp</small></div>
+</section>
+
+<section id="about" class="about">
+  <div><small>ABOUT YOUR STORE</small><h2>Play. Splash. Smile.</h2><p>YOUR STORE brings colorful, clearly toy-oriented products for outdoor family fun. Product descriptions, pricing and ordering can be updated whenever you need.</p></div>
+  <div class="about-box"><b>🚚 Fast Delivery</b><b>💳 Cash on Delivery</b><b>⭐ Quality Collection</b><b>📦 Easy Ordering</b></div>
+</section>
+
+<section id="contact" class="contact">
+  <div><small>CONTACT US</small><h2>Ready to order?</h2><p>Send your details and order request.</p></div>
+  <form onsubmit="submitOrder(event)">
+    <input id="name" required placeholder="Your Name">
+    <input id="phone" required placeholder="WhatsApp / Phone">
+    <input id="address" required placeholder="Delivery Address">
+    <button class="shop-btn" type="submit">Place Order Request</button>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div><a class="brand" href="#home"><span class="bag">▰</span><span>YOUR<span>STORE</span><small>Toys • Fun • Always!</small></span></a><p>Play Today. A Better Tomorrow. ❤️</p></div>
+    <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <div><h4>Customer Service</h4><a href="#">Shipping Policy</a><a href="#">Return Policy</a><a href="#">Privacy Policy</a><a href="#">Terms & Conditions</a></div>
+    <div><h4>Contact</h4><p>WhatsApp: +92 300 1234567</p><p>Email: support@yourstore.com</p><p>Pakistan</p></div>
+  </div>
+  <div class="copyright">© 2026 YOUR STORE. All Rights Reserved.</div>
+</footer>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeCart()">
+  <div class="cart"><button class="x" onclick="closeCart()">×</button><h2>Your Cart</h2><div id="items"></div><div class="total">Total: <b id="total">Rs. 0</b></div><button class="shop-btn" onclick="document.querySelector('#contact').scrollIntoView();closeCart()">Continue to Order</button></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
